@@ -1,0 +1,26 @@
+# ---------- macOS / Finder ----------
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---------- edytory ----------
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---------- narzędzia i notatki z pracy (nie publikujemy) ----------
+.agents/
+.impeccable/
+skills-lock.json
+DESIGN.md
+PRODUCT.md
+
+# ---------- zależności i build (strona ich nie ma — na wypadek eksperymentów) ----------
+node_modules/
+dist/
+build/
+
+# ---------- logi ----------
+*.log
